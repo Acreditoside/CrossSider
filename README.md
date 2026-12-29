@@ -23,6 +23,9 @@ Windows SmartScreen may warn about an unknown app because the program is not cod
 
 Your settings (mira.cfg), your crosshairs (the miras folder) and crosssider-log.txt are saved in %APPDATA%\CrossSider (type %appdata% in File Explorer), so the program can sit anywhere, even on the Desktop. For a portable setup, create an empty folder named miras next to the .exe: it then saves everything there. To uninstall, delete the program and that folder.
 
+<img width="1106" height="677" alt="CrossSider" src="https://github.com/user-attachments/assets/ee922407-d481-46dc-89ee-6d39176a905c" />
+
+
 Build from source
 
 Install Rust and the Visual Studio Build Tools (C++ desktop workload), then:
